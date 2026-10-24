@@ -1,0 +1,54 @@
+id,name,email,department,salary,hire_date,age,state
+1,Alice Smith,alice.smith@example.com,Engineering,85000,2020-03-15,32,CA
+2,Bob Johnson,bob.johnson@example.com,Marketing,72000,2019-06-20,41,NY
+3,Charlie Brown,charlie.brown@example.com,Sales,68000,2021-01-10,29,TX
+4,Diana Prince,diana.prince@example.com,Engineering,95000,2018-11-05,36,WA
+5,Evan Wright,evan.wright@example.com,Finance,88000,2022-04-18,34,IL
+6,Fiona Gallagher,fiona.g@example.com,Human Resources,65000,2020-09-01,30,FL
+7,George Clark,george.clark@example.com,Engineering,102000,2017-08-12,45,CA
+8,Hannah Abbott,hannah.a@example.com,Sales,71000,2021-07-23,27,NC
+9,Ian Malcolm,ian.malcolm@example.com,Marketing,79000,2019-12-03,38,NY
+10,Julia Roberts,julia.r@example.com,Finance,91000,2018-05-30,42,TX
+11,Kevin Bacon,kevin.bacon@example.com,Engineering,87000,2022-02-14,31,CA
+12,John Doe,john.doe@example.com,Engineering,82000,2021-03-10,33,TX
+12,John Doe,john.doe@example.com,Engineering,82000,2021-03-10,33,TX
+13,Liam Neeson,liam.n@example.com,Operations,76000,2020-10-15,44,OH
+14,Maya Angelou,maya.a@example.com,Human Resources,69000,2019-04-22,39,GA
+15,Noah Centineo,noah.c@example.com,Marketing,74000,2021-08-19,28,CA
+16,Olivia Wilde,,Engineering,93000,2017-11-30,35,WA
+17,Peter Parker,peter.parker@example.com,Marketting,73000,2022-06-01,26,NY
+18,Quinn Fabray,quinn.f@example.com,Sales,N/A,2020-01-25,30,IL
+19,Rachel Green,rachel.green@example.com,Finance,89000,31/13/2023,32,NY
+20,Steve Rogers,steve.rogers@example.com,Engineering,999999,2018-07-04,40,VA
+21,Tina Fey,tina.fey@example.com,Engneering,92000,2019-03-11,43,CA
+22,Uma Thurman,uma.thurman@example.com,Marketing,NaN,2021-11-08,37,MA
+23,Victor Frankenstein,victor.f@example.com,Finance,86000,2020-05-19,39,PA
+24,Jane Smith,jane.smith@example.com,Marketing,75000,2020-08-14,35,NY
+24,Jane Smith,jane.smith@example.com,Marketing,75000,2020-08-14,35,NY
+25,Wendy Darling,wendy.d@example.com,Human Resources,null,2022-09-30,29,WA
+26,Xavier Woods,xavier.w@example.com,Sales,67000,2021-04-12,33,FL
+27,  Alice Smith  ,alice.smith2@example.com,Engineering,86000,2020-02-18,31,CA
+28,Zack Morris,zack.morris@example.com,Marketing,71000,2019-10-05,36,CA
+29,Arthur Dent,arthur.dent@example.com,Operations,64000,2021-12-01,42,MI
+30,Bruce Wayne,bruce.wayne@example.com,Engineering,15000000,2016-04-20,41,NJ
+31,Clark Kent,clark.kent@example.com,Sales,69000,2020-06-15,34,KS
+32,David Copperfield,david.c@example.com,Finance,USD 75000,2021-03-22,38,NV
+33,Emma Watson,emma.watson@example.com,Engineering   ,94000,2018-09-17,32,CA
+34,Frank Castle,frank.c@example.com,Operations,77000,2022-01-10,46,NY
+35,Grace Hopper,grace.hopper@example.com,Engineering,110000,2015-12-09,52,VA
+36,Harry Potter,harry.potter@example.com,Sales,72000,2021-09-01,thirty,CO
+37,Iris West,iris.west@example.com,Marketing,76000,2020-07-28,29,MO
+38,Jack Sparrow,jack.sparrow@example.com,Finanace,83000,2019-05-14,40,FL
+39,Kathy Bates,kathy.b@example.com,Human Resources,68000,2022-03-03,45,TN
+40,Robert Taylor,robert.taylor@example.com,Sales,70000,2021-05-18,34,TX
+40,Robert Taylor,robert.taylor@example.com,Sales,70000,2021-05-18,34,TX
+41,Luke Skywalker,luke.s@example.com,Engineering,-50000,2020-11-12,28,AZ
+42,Monika Lewinsky,monika.l@example.com,Marketing,73000,2022-08-24,31,  CA
+43,Natasha Romanoff,natasha.r@example.com,Operations,89000,2019-01-16,36,NY
+44,Oscar Isaac,oscar.i@example.com,Sales,74000,2021-10-09,33,TX
+45,Peggy Carter,peggy.carter@example.com,Human Resources,71000,2023-04-31,39,DC
+46,Ron Weasley,ron.weasley@example.com,Sales,65000,2022-05-12,27,OR
+47,Sarah Connor,sarah.c@example.com,,96000,2018-02-28,43,CA
+48,Tony Stark,tony.stark@example.com,Engineering,125000,2017-03-25,48,NY
+49,Ursula Corbero,ursula.c@example.com,Finance,87000,2020-12-14,35,TX
+50,Vito Corleone,vito.c@example.com,Operations,98000,2016-08-08,55,NY
